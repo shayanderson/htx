@@ -1,0 +1,7 @@
+{{ define "content" }}
+<h1>Index Page: {{.name}}</h1>
+{{ include "unit/name" . }}
+{{ include "unit/var" (map "k1" "v1" "k2" .name) }}
+{{ include "unit/var2" (map "items" (list "one" "two")) }}
+{{ template "example" . }}
+{{ end }}
